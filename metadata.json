@@ -1,0 +1,6 @@
+{
+  "name": "Simulator PABX 3D",
+  "description": "Simulator PABX 3D interaktif dengan lima gedung, rak PABX, ruang telko, ruang UPS, jalur kabel berwarna, dan simulasi panggilan kantor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
